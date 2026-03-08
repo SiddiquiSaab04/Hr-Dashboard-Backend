@@ -3,9 +3,9 @@
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
-    "build": "tsc",
-    "start": "node dist/index.ts",
-    "dev": "nodemon src/index.ts",
+    "build": "node init && tsc",
+    "start": "node init && node dist/index.ts",
+    "dev": "node init && nodemon src/index.ts",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
